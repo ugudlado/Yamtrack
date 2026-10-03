@@ -16,3 +16,6 @@ requests.http
 TODO.txt
 .codex
 .cache
+.agents/skills/
+.claude/settings.local.json
+.claude/skills/find-skills
