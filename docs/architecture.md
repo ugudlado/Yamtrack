@@ -30,7 +30,7 @@ SQLite (`src/db/db.sqlite3`, the default) or PostgreSQL (when `DB_HOST` is set),
 
 ## Integrations
 
-- Metadata: TMDB, MyAnimeList, IGDB, Open Library, Hardcover, Comic Vine, MangaUpdates, BoardGameGeek, TVDB; keys come from environment variables ([docs/env-variables.md](docs/env-variables.md)).
+- Metadata: TMDB, MyAnimeList, IGDB, Open Library, Hardcover, Comic Vine, MangaUpdates, BoardGameGeek, TVDB; keys come from environment variables ([docs/env-variables.md](env-variables.md)).
 - Import sources: Trakt, Simkl, MyAnimeList, AniList, Kitsu, plus Goodreads, HowLongToBeat, IMDB, Steam and Yamtrack CSV.
 - Media servers: Jellyfin, Plex and Emby webhooks.
 - Notifications: Apprise. Auth: django-allauth (local, OIDC, social providers).

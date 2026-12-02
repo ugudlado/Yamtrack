@@ -6,7 +6,7 @@ What Yamtrack is, who it's for and the rules it must keep. Facts below come from
 
 Yamtrack is a self-hosted media tracker for movies, TV shows (per season and episode), anime, manga, video games, books, comics and board games. Each entry keeps a score, status, progress, repeats, start and end dates, notes and a history of every change. Media is looked up from external databases (TMDB, MyAnimeList, IGDB, Open Library, Hardcover, Comic Vine, MangaUpdates, BoardGameGeek) or created by hand. The full feature list is in [README.md](README.md); user docs are at https://fuzzygrim.github.io/Yamtrack/ and in [docs/](docs).
 
-This repo is the owner's fork of FuzzyGrim/Yamtrack (inferred from the remotes); the product is upstream's.
+Yamtrack is FuzzyGrim's project (see the README and `zensical.toml`); this repo's only remote is `origin` (ugudlado/Yamtrack).
 
 ## Users
 
